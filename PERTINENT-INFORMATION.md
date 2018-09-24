@@ -31,3 +31,35 @@ Before moving further, let us see few reasons why pick and place robots are pref
 • They increase the safety of the working environment and actually never get tired.
 
 ![Flow Chart](https://www.scribd.com/document/136186733/Pick-and-Place-Robot-Mohammad-HafizuddinBin-Ahmad-Sabri-TJ211-M49-2008)
+
+## 2. TYPES OF PICK AND PLACE ROBOTS:
+
+a. Robotic Arm: 
+
+   Probably the most common type of pick and place robot is the robotic arm type; which typically come as 5 axis robots 
+   for standard pick and place application in plane, or 6 axis robots for more complex applications where the products 
+   needs twisting from the horizontal
+![Robotic Arm(https://www.granta-automation.co.uk)
+
+b. Cartesian:
+The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but is now not so commonly installed apart from for injection moulding machines.
+![Cartesian](https://www.granta-automation.co.uk)
+
+c.Delta
+
+Delta robots are mounted above conveyors and are typically used for high speed pick and place applications.
+
+![Delta](https://www.granta-automation.co.uk)
+
+d. Fast Pick
+
+Fast pick robots are also another option for fast pick and place applications; with cycle times as fast as 150 cycles per minute.
+![Fast Pick](https://www.granta-automation.co.uk)
+
+e. Collaborative
+
+In recent years a wide range of different types of collaborative robots have hit the market and these are becoming increasingly used in industrial applications, but they are mostly smaller, slower robots with less of the complex functionality available. This limits their usefulness for some applications.
+
+
+![Collaborative](https://www.granta-automation.co.uk)
+
