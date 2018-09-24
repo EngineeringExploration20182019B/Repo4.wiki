@@ -61,6 +61,32 @@ e. Collaborative
 
 In recent years a wide range of different types of collaborative robots have hit the market and these are becoming increasingly used in industrial applications, but they are mostly smaller, slower robots with less of the complex functionality available. This limits their usefulness for some applications.
 
-
 ![Collaborative](https://www.granta-automation.co.uk)
+
+## INSTALLATION OF THIS ROBOTS:
+
+Installing and commissioning robotic systems requires a wide range of skilled automation engineers; from robot programmers and PLC programmers through to mechanical engineers and CAD design engineers.
+
+## TYPES OF ROBOTIC PICKS:
+
+### Small Robotic Pick and Place System
+
+Small robotic pick and place systems are usually used where the product is small, and the distance that the product needs to be moved is short. Some example applications where a small pick and place system would be appropriate include; packing chocolates into boxes, transferring small items from a conveyor to a tray or conveyor, placing components into a circuit board and orientation of small parts.
+
+### Medium Robotic Pick and Place System
+
+Medium pick and place robots are usually used where the product is larger and needs to be moved over a longer distance, or where there are multiple smaller pick and place applications
+that come together. Some example applications of a medium pick and place system include; moving products between machines, movement of products within a food production process, and assembly of components.
+
+### Large Robotic Pick and Place System
+
+Large robotic pick and place systems are usually used where the product is very large, or very heavy for example products weighing 100Kg or even up to as much as 1,000Kg +. Some example applications for a large pick and place system include; moving cars on a production line, moving large sheets of glass and raw materials on production lines etc.
+
+### Conclusion
+
+Whilst this post gives you a broad overview of the different types of robotic pick and place systems, it is always important to have your own requirements professionally assessed to ensure you receive the optimum solution to meet your needs. Along with many other benefits, a truly bespoke pick and place system will enable you to increase efficiency, reduce product defects, improve productivity, reduce wasted space, reduce the risk of repetitive strain injury, run your plant 24/7, and improve profits.
+
+
+
+
 
