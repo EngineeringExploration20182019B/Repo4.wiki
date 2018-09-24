@@ -54,6 +54,7 @@ Delta robots are mounted above conveyors and are typically used for high speed p
 d. Fast Pick
 
 Fast pick robots are also another option for fast pick and place applications; with cycle times as fast as 150 cycles per minute.
+
 ![Fast Pick](https://www.granta-automation.co.uk)
 
 e. Collaborative
