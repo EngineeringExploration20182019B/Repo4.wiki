@@ -121,3 +121,6 @@ The pick and place robot actually consists of:
 
 • Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
 
+## 5. Table: Information Collected by various Sources
+
+
