@@ -105,4 +105,8 @@ Whilst this post gives you a broad overview of the different types of robotic pi
 14. https://www.scribd.com/project-report
 15. https://www.airccse.org/journal/avc/papers
 
+## 4. Components and Sub-components
+
+![Pick N Place Robot byEdgefxKits](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg)
+
 
