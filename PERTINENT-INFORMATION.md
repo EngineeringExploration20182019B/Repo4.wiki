@@ -87,6 +87,22 @@ Large robotic pick and place systems are usually used where the product is very 
 Whilst this post gives you a broad overview of the different types of robotic pick and place systems, it is always important to have your own requirements professionally assessed to ensure you receive the optimum solution to meet your needs. Along with many other benefits, a truly bespoke pick and place system will enable you to increase efficiency, reduce product defects, improve productivity, reduce wasted space, reduce the risk of repetitive strain injury, run your plant 24/7, and improve profits.
 
 
+## 3. DIY’s
 
+1. https://www.universal.robots.com/applicatios.picandplace
+2. https://www.robots.com/applications.pickandplace
+3. https://www.robotics.pic-and-place
+4. https://www.elprocurs.com/pick-n-place
+5. https://www.blastiansolutions.com
+6. https://www.edgefx.in/picandplacerobot
+7. https://www.slideshare.svsantoshkumar/pick-and-place
+8. https://www.ipfonline/detailnews/pic-n-place
+9. www.nevonprojects.com/remote-controlled-pick-n-place
+10. https://wwww.skyfilabs/project-ideas.com/pick-n-place
+11. https://www.edgefxkits.com/pick-n-place
+12. https://www.granta-automation.co.uk/types-of-pick-n-place
+13. https://www.blog.robotiq.in
+14. https://www.scribd.com/project-report
+15. https://www.airccse.org/journal/avc/papers
 
 
